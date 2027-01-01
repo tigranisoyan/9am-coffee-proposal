@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ 9 AM Coffee &amp; More</title>
+<meta name="description" content="Կայքի առաջարկ սրճարանի համար։ Պաշտոնական կայք չէ։">
+<meta property="og:title" content="Կայքի առաջարկ՝ 9 AM Coffee &amp; More">
+<meta property="og:description" content="Պաշտոնական կայք չէ։">
+<meta property="og:image" content="photos/hall.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="photos/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200..600&family=Noto+Sans+Armenian:wdth,wght@62.5..100,100..900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --char: #232323; --sage: #a9c4c0; --sage-soft: #dfeae8; --plaster: #c9a898; --plaster-soft: #efe3dc;
+  --orange: #b8481f; --white: #fff; --line: rgba(35,35,35,.18);
+  --num: "Jost", "Noto Sans Armenian", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { font: 400 1.0625rem/1.6 "Noto Sans Armenian", "Jost", sans-serif; color: var(--char); background: var(--sage-soft); }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.wrap { width: min(74rem, 100% - 2.5rem); margin-inline: auto; }
+.draft { background: var(--char); color: #fff; font-size: .875rem; line-height: 1.45; padding: .6rem 0; }
+h1, h2 { font-weight: 300; line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.9rem); }
+
+.top { position: sticky; top: 0; z-index: 5; background: var(--sage-soft); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
+.top img { width: 2.75rem; height: 2.75rem; border-radius: .5rem; }
+.top nav { display: flex; gap: 1.5rem; margin-left: auto; }
+.top nav a { text-decoration: none; padding: .6rem 0; }
+.top nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.4rem; border-radius: 3rem; background: var(--char); color: #fff; text-decoration: none; font-weight: 500; }
+.btn:hover { background: var(--orange); }
+.btn--line { background: none; color: var(--char); box-shadow: inset 0 0 0 1.5px var(--char); }
+.btn--line:hover { color: #fff; }
+
+.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); min-height: min(44rem, calc(100svh - 7rem)); background: var(--sage); }
+.hero__say { padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 4.5rem); display: flex; flex-direction: column; justify-content: center; }
+.hero h1 { font-family: var(--num); line-height: 1; }
+.hero h1 span { display: block; font-size: clamp(5rem, 11vw, 9.5rem); letter-spacing: -.04em; line-height: .95; margin-left: -.04em; }
+.hero h1 small { display: block; font-size: clamp(1.6rem, 2.8vw, 2.3rem); margin-top: .3rem; }
+.hero p { margin: 1.5rem 0 1.8rem; max-width: 36ch; font-size: 1.15rem; }
+.hero__pics { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: 1fr 1fr; gap: .5rem; padding-left: .5rem; }
+.hero__pics div { position: relative; overflow: hidden; }
+.hero__pics div:first-child { grid-row: 1 / 3; }
+.hero__pics div img { position: absolute; inset: 0; }
+
+.menu { background: #fff; padding: clamp(3rem, 7vw, 6rem) 0; }
+.menu__head { display: flex; flex-wrap: wrap; gap: 1rem 3rem; align-items: end; justify-content: space-between; }
+.menu__head p { max-width: 38ch; }
+.chips { display: flex; gap: .5rem; overflow-x: auto; padding: 1.5rem 0; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; min-height: 2.75rem; padding: .4rem 1.1rem; border-radius: 2rem; border: 1.5px solid var(--line); background: none; cursor: pointer; }
+.chips button:hover { border-color: var(--char); }
+.chips button[aria-pressed=true] { background: var(--char); border-color: var(--char); color: #fff; }
+.note { background: var(--plaster-soft); padding: .8rem 1.1rem; border-radius: .6rem; margin-bottom: .5rem; }
+.dishes { list-style: none; padding: 0; columns: 2; column-gap: 4rem; }
+.dishes li { break-inside: avoid; display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.dishes b { font-weight: 500; }
+.dishes span { font-family: var(--num); font-size: 1.15rem; white-space: nowrap; }
+.dishes small { grid-column: 1; font-size: .92rem; line-height: 1.45; color: #575757; }
+
+.bar { background: var(--char); color: #fff; padding: clamp(3rem, 7vw, 6rem) 0; }
+.bar .wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem 4rem; align-items: center; }
+.bar__pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.bar__pics img { aspect-ratio: 2/3; }
+.bar p { margin-top: 1rem; color: #d6d6d6; max-width: 34ch; }
+
+.go { display: grid; grid-template-columns: 1fr 1fr; background: var(--plaster-soft); }
+.go__pic { min-height: 24rem; max-height: 40rem; }
+.go__text { padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 4.5rem); align-self: center; }
+.go__text p { margin: 1.1rem 0 1.6rem; max-width: 42ch; }
+
+.place { padding: clamp(3rem, 7vw, 6rem) 0; }
+.place .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2.5rem 5rem; }
+.place figure { aspect-ratio: 3/4; max-height: 38rem; }
+.facts { list-style: none; padding: 0; margin: 1.5rem 0 2rem; }
+.facts li { padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.hours { border-collapse: collapse; margin: 1.2rem 0 1.8rem; }
+.hours td { padding: .3rem 2rem .3rem 0; }
+.hours td + td { font-family: var(--num); font-size: 1.15rem; }
+.acts { display: flex; flex-wrap: wrap; gap: .7rem; }
+footer { background: var(--char); color: #d6d6d6; padding: 2rem 0; font-size: .92rem; }
+
+@media (max-width: 52rem) {
+  .top nav { display: none; }
+  .top .btn { margin-left: auto; }
+  .hero, .go, .place .wrap, .bar .wrap { grid-template-columns: 1fr; }
+  .hero__pics { order: -1; height: 40svh; min-height: 17rem; padding: 0; }
+  .dishes { columns: 1; }
+  .bar__pics { gap: .5rem; }
+  .place figure { aspect-ratio: 4/3; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<p class="draft"><span class="wrap" style="display:block"><b>Սա կայքի առաջարկ է, ոչ թե սրճարանի պաշտոնական կայքը։</b> Լուսանկարներն ու գները Yandex Maps-ից են։</span></p>
+<header class="top"><div class="wrap">
+  <a href="#main" aria-label="9 AM Coffee &amp; More, էջի սկիզբ"><img src="photos/logo.jpg" alt=""></a>
+  <nav aria-label="Բաժիններ"><a href="#menu">Մենյու</a><a href="#go">Վերցնել հետը</a><a href="#place">Հասցե</a></nav>
+  <a class="btn" href="tel:+37444994433">044 99 44 33</a>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero__say">
+    <h1><span>9 AM</span><small>Coffee &amp; More</small></h1>
+    <p>Սրճարան Երևանի կենտրոնում՝ նախաճաշ, սուրճ և ճաշ Գրիգոր Լուսավորիչ 9 հասցեում։</p>
+    <div class="acts"><a class="btn" href="#menu">Տեսնել մենյուն</a><a class="btn btn--line" href="#place">Հասցե և ժամեր</a></div>
+  </div>
+  <div class="hero__pics">
+    <div><img src="photos/hall.jpg" alt="Սրահը՝ կլոր սեղաններով, պատին 9 AM-ի կապտականաչ ցուցանակը"></div>
+    <div><img src="photos/shakshuka.jpg" alt="Շակշուկա երկու պոշե ձվով"></div>
+    <div><img src="photos/chicken.jpg" alt="Սենդվիչ խրթխրթան հավով և կարմիր կաղամբով"></div>
+  </div>
+</section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="menu__head"><h2>Մենյու</h2></div>
+  <div class="chips" id="chips" role="group" aria-label="Մենյուի բաժիններ"></div>
+  <p class="note" id="note" hidden></p>
+  <ul class="dishes" id="dishes"></ul>
+</div></section>
+
+<section class="bar"><div class="wrap">
+  <div><h2>Սուրճ և սառը ըմպելիքներ</h2><p>Մեր բարիստաները պատրաստում են և՛ դասական սուրճ, և՛ սառը կոկտեյլներ՝ նարնջի հյութով կամ կաթով։</p></div>
+  <div class="bar__pics">
+    <img loading="lazy" src="photos/coffee.jpg" alt="Շերտավոր սուրճ կաթով՝ ապակե բաժակում">
+    <img loading="lazy" src="photos/bumble.jpg" alt="Սառը սուրճ նարնջի հյութով">
+    <img loading="lazy" src="photos/latte.jpg" alt="Լատե՝ խիտ փրփուրով">
+  </div>
+</div></section>
+
+<section class="go" id="go">
+  <div class="go__pic"><img loading="lazy" src="photos/grab.jpg" alt="Սառնարան՝ պատրաստի աղցաններով, սենդվիչներով և ըմպելիքներով"></div>
+  <div class="go__text"><h2>Շտապո՞ւմ եք</h2><p>Սառնարանում միշտ կան փաթեթավորված աղցաններ, բոուլներ և սենդվիչներ։ Վերցրեք, վճարեք և գնացեք։ Կա նաև առաքում։</p><a class="btn" href="https://wa.me/37444994433" rel="noopener" target="_blank">Գրել WhatsApp-ով</a></div>
+</section>
+
+<section class="place" id="place"><div class="wrap">
+  <figure><img loading="lazy" src="photos/window.jpg" alt="Սրճարանի սրահը՝ մեծ պատուհանով և հյուսած լամպերով"></figure>
+  <div>
+    <h2>Սուրբ Գրիգոր Լուսավորիչ 9, 1-ին հարկ</h2>
+    <ul class="facts">
+      <li>Մուտքը փողոցից է և բիզնես կենտրոնի ներսից</li>
+      <li>Wi-Fi, ամառային տեռաս, կայանատեղի</li>
+      <li>Կարող եք գալ շան կամ կատվի հետ</li>
+      <li>Կազմակերպում ենք ծննդյան տոներ և գործնական հանդիպումներ</li>
+    </ul>
+    <table class="hours"><tbody>
+      <tr><td>Երկուշաբթի – հինգշաբթի</td><td>08:00–21:00</td></tr>
+      <tr><td>Կիրակի</td><td>09:00–21:00</td></tr>
+      <tr><td>Ուրբաթ, շաբաթ</td><td>կճշտենք</td></tr>
+    </tbody></table>
+    <div class="acts"><a class="btn" href="https://yandex.com/maps/org/9_am_coffee_more/191952339350/" rel="noopener" target="_blank">Ինչպես հասնել</a><a class="btn btn--line" href="https://www.instagram.com/9am.evn" rel="noopener" target="_blank">Instagram</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Կայքի առաջարկ 9 AM Coffee &amp; More սրճարանի համար։ Պաշտոնական կայք չէ։</div></footer>
+
+<script>
+const MENU = [
+ ['Նախաճաշ','early',[
+  ['Շակշուկա',2200,'Լոլիկ, պոշե ձվեր, համեմ, սխտոր, պարմեզան'],
+  ['Պոշե ձվեր ձաձիկի սոուսով',1900,'Խրթխրթան սոխ, կծու սոուս, պիստակ'],
+  ['Օմլետ բեկոնով և չեդեր սոուսով',2900,'Լոլիկ, պարմեզան'],
+  ['Օմլետ իշխանով և ստրաչատելլայով',3300,'Պիստակ, պապրիկայի յուղ'],
+  ['Բենեդիկտ բեկոնով',3500,'Բրիոշ, պոշե ձվեր, ավոկադո, հոլանդական սոուս'],
+  ['Բենեդիկտ իշխանով',3900,'Բրիոշ, պոշե ձվեր, ավոկադո, հոլանդական սոուս'],
+  ['Տոստ սքրեմբլով',2800,'Թթխմորով հաց, ավոկադո, սերուցքային պանիր'],
+  ['Հաշբրաուն բեկոնով',2900,'Պոշե ձու, չեդեր սոուս, կանաչի'],
+  ['Հաշբրաուն իշխանով',3400,'Ստրաչատելլա, կանաչի, պարմեզան'],
+  ['Բրնձի շիլա կոկոսի կաթով',1750,'Շոկոլադ, նուշ, կտավատի սերմ, բալ'],
+  ['Վարսակի շիլա տապակած բանանով',1500,'Գրանոլա, շոկոլադ, բալ'],
+  ['Վարսակի շիլա գրանոլայով',1500,'Շոկոլադ, նուշ, կտավատի սերմ, բալ']]],
+ ['Սենդվիչներ','all',[
+  ['Մորտադելլա և ստրաչատելլա',3200,'Թթխմորով հաց, ռուկոլա, պեստո, պիստակ'],
+  ['Խրթխրթան հավ և քոուլ-սլոու',2900,'Թթխմորով հաց, ձաձիկի, չեդեր սոուս'],
+  ['Բեկոն և օմլետ',2900,'Չեդեր սոուս, խրթխրթան սոխ'],
+  ['Հնդկահավի պաստրամի',2900,'Մեղր-մանանեխ, այսբերգ, այոլի'],
+  ['Թունա',3200,'Բագետ, վարունգ, կապար, պանրի մուս'],
+  ['Իշխան',3200,'Բագետ, վարունգ, կապար, սամիթով սոուս'],
+  ['Ռոստբիֆ',3600,'Կարամելացված սոխ, չեդեր, մեղր-մանանեխ']]],
+ ['Աղցաններ և բոուլներ','all',[
+  ['Կեսար հավով',2800,''],['Կեսար հնդկահավի պաստրամիով',2900,''],['Կեսար ծովախեցգետնով',3300,''],['Կեսար իշխանով',3600,''],
+  ['Կանաչ աղցան հավով',3200,'Դդմիկ, ավոկադո, էդամամե, վարունգ'],
+  ['Կանաչ աղցան չորացրած լոլիկով',3100,'Էդամամե, ավոկադո, ռուկոլա, պիստակ'],
+  ['Աղցան թարմ թունայով',3300,'Ռուկոլա, սպանախ, լոլիկ, ավոկադո'],
+  ['Աղցան ռոստբիֆով',3100,'Բողկ, լոլիկ, մեղր-մանանեխ'],
+  ['Բոուլ պաստրամիով և բլղուրով',3200,'Պոշե ձու, վարունգ, լոլիկ'],
+  ['Բոուլ հավով և բրնձով',3200,'Սպանախ, քոուլ-սլոու, եգիպտացորեն'],
+  ['Բոուլ ծովախեցգետնով և կինոայով',4100,'Օմլետ, էդամամե, ռուկոլա']]],
+ ['Ապուրներ','all',[
+  ['Լոլիկի կրեմ-ապուր',1450,'Բուլղարական պղպեղ, չորահաց'],
+  ['Ոսպով և բրոկոլիով ապուր',1600,'Հավի արգանակ, սերուցք, չորահաց'],
+  ['Չեդեր կրեմ-ապուր',1950,'Կարտոֆիլ, հավ, խրթխրթան սոխ'],
+  ['Տոմ յամ',3600,'Կոկոսի կաթ, ծովախեցգետին, կաղամար, բրինձ']]],
+ ['Պաստա և ուդոն','all',[
+  ['Պաստա հավով և սնկով',2500,'Ֆետուչինի, սերուցք, պարմեզան'],['Բոլոնեզե',2500,'Տավարի աղացած միս, լոլիկ, պարմեզան'],
+  ['Սպագետի պեստոյով և սպանախով',2400,'Լոլիկ, դդմիկ, պիստակ'],['Կարբոնարա',2900,'Բեկոն, սերուցք, դեղնուց, պարմեզան'],
+  ['Պաստա ծովախեցգետնով',3600,'Սպանախի սոուս, սերուցք'],['Դդմիկի պաստա հավով',2600,'Սպանախ, պեստո, պարմեզան'],
+  ['Ուդոն բանջարեղենով',2400,''],['Ուդոն հավով',2800,''],['Ուդոն ծովախեցգետնով',3500,''],['Ուդոն հորթի մսով',3600,''],['Ուդոն իշխանով',3600,'']]],
+ ['Տաք ուտեստներ','all',[
+  ['Հավի պիկատա',3400,'Խրթխրթան կրծքամիս, կապար, կիտրոն'],['Հավ սնկի սոուսով',3400,'Կարտոֆիլ ֆրի, պարմեզան'],
+  ['Հնդկահավ սպանախի սոուսով',4200,'Սմբուկ, դդմիկ, պղպեղ'],['Հնդկահավ սիցիլիական սոուսով',4500,'Բրոկոլի, ստրաչատելլա, պիստակ'],
+  ['Խոզի փափկամիս պղպեղի սոուսով',4500,'Կարտոֆիլի պյուրե, չորիսո'],['Թխած բանջարեղեն ստրաչատելլայով',3200,'Բրոկոլի, ծաղկակաղամբ, սմբուկ, պեստո'],
+  ['Կեսադիլյա հորթի մսով',2600,'Եգիպտացորեն, մոցարելլա, հալապենյո'],['Բուրիտո խոզի մսով',2700,'Լոբի, մոցարելլա, հալապենյո'],['Ֆլաուտաս հավով',2200,'Մոցարելլա, այոլի']]],
+ ['Խորտիկներ','late',[
+  ['Բրուսկետա ռոստբիֆով',1800,'Դոր բլյու, չորացրած լոլիկ'],['Բրուսկետա չորացրած լոլիկով',1500,'Պեստո, քեշյու, բալզամիկ'],
+  ['Բրուսկետա իշխանով',1500,'Սերուցքային պանիր, սամիթ, կապար'],['Բրուսկետա ծովախեցգետնով',2200,'Գուակամոլե, քաղցր չիլի'],
+  ['Բրուսկետա տանձով և պրոշուտոյով',2000,'Դոր բլյու, մեղր, պիստակ'],
+  ['Պանրի հավաքածու',7500,'Կամամբեր, պարմեզան, դոր բլյու, չեչիլ, մեղր'],['Մսի հավաքածու',5500,'Պրոշուտո, չորիսո, կոպպա'],['Մրգի հավաքածու',6500,'Արքայախնձոր, գրեյպֆրուտ, տանձ, ելակ']]]
+];
+const $ = id => document.getElementById(id);
+let tab = 0;
+const money = n => n.toLocaleString('ru-RU').replace(/\s/g, '\u00a0') + '\u00a0֏';
+MENU.forEach((m, i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = m[0];
+  b.onclick = () => { tab = i; draw(); }; $('chips').append(b);
+});
+function draw() {
+  [...$('chips').children].forEach((b, i) => b.setAttribute('aria-pressed', i === tab));
+  const [, when, list] = MENU[tab];
+  $('note').hidden = when === 'all';
+  $('note').textContent = when === 'early' ? 'Նախաճաշը մատուցում ենք մինչև 12:00։' : 'Խորտիկները մատուցում ենք 15:00-ից։';
+  $('dishes').replaceChildren(...list.map(([n, p, d]) => {
+    const li = document.createElement('li'), b = document.createElement('b'), s = document.createElement('span');
+    b.textContent = n; s.textContent = money(p); li.append(b, s);
+    if (d) { const t = document.createElement('small'); t.textContent = d; li.append(t); }
+    return li;
+  }));
+}
+draw();
+</script>
+</body>
+</html>
